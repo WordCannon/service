@@ -1,4 +1,4 @@
-FROM node:12.13.1
+FROM node:26.15.0
 
 RUN mkdir -p /opt/app
 
